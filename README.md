@@ -1,2 +1,2 @@
 # bca-ecom-prjt
-Using Django Framework
+Using Django Frameworkpy
